@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://p-670c706d2f.zdqad.cn/sitemap.xml
